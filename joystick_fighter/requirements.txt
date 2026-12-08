@@ -1,0 +1,4 @@
+# 双摇杆格斗 —— 运行本项目只需要这两个库
+# 安装： pip install -r requirements.txt
+pygame>=2.5
+pyserial>=3.5
