@@ -34,7 +34,7 @@
 
 ## 3. 任务二：烧固件
 
-### 3.1 烧固件
+### 3.1 烧固件 需要烧写的程序在解压的joystick3文件夹里
 
 1. 打开 Arduino IDE → `文件 → 打开` → 选 `joystick3/joystick3.ino`
 2. `工具 → 开发板` 选 **Arduino Uno**
